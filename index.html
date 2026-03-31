@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Playing Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">CINEMA NOW</div>
+        <div class="topbar-badge">NOW PLAYING</div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">TMDb 실시간 상영작</p>
+        <h1>극장에서 만나는 최신 영화</h1>
+        <p class="hero-text">
+          현재 상영 중인 영화 포스터와 제목을 한눈에 확인해보세요.
+        </p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="section-heading">
+        <h2>지금 상영 중</h2>
+        <p>영화 포스터를 눌러 상세 정보를 확인할 수 있어요.</p>
+      </section>
+
+      <section id="status" class="status-card">영화 목록을 불러오는 중입니다...</section>
+      <section id="movie-grid" class="movie-grid" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
